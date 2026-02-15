@@ -33,6 +33,7 @@ p{
   font-size: 14px;
   font-weight: 400;
   color: #9A9EA7;
+  margin: 0;
   
   
 }
@@ -188,9 +189,7 @@ nav .user a:hover{
 /* logo section end  */
 
 /* card section start  */
-.card-part{
 
-}
 .card-part .right-part {
   gap: 19px;
 }
@@ -297,6 +296,9 @@ nav .user a:hover{
 /* auction secion end  */
 
 /* find section start  */
+.find-section{
+  padding: 105px 0 102px 0;
+}
 .find-section .menU ul{
   gap: 5px;
 }
@@ -319,4 +321,230 @@ nav .user a:hover{
    border-radius: 8px;
   border:1px solid #EEEEEE;
 }
+.find-section .row{
+  margin-top: 40px;
+}
+.find-section .left-part .img-p{
+  gap: 30px;
+}
+.find-section .left-part .img-p p{
+  margin: 0;
+}
+.find-section .left-part{
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  margin-top: 60px;
+}
+.find-section .company{
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 25px;
+}
+.find-section .lasst{
+  margin-top: 50px;
+}
+.find-section .company h6{
+  font-size: 16px;
+  font-weight: 600;
+  color: #0D0A19;
+}
+.find-section .company p{
+  font-size: 14px;
+  font-weight: 300;
+  margin: 0;
+}
+.find-section .company .com-name{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-right: 70px;
+
+}
 /* find section end  */
+
+/* footer section start  */
+.footer{
+  background-color: #F5F6F7;
+  padding: 56px 0 58px 0;
+}
+
+.footer h6{
+  font-size: 14px;
+  font-weight: 700;
+  color: #0D0A19;
+}
+.footer .footer-menus{
+  display: flex;
+  justify-content: space-around;
+  align-items: start;
+}
+.footer .menus .menus-p{
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+ 
+}
+.footer .menus .menus-p p{
+  transition: 0.4s;
+   cursor: pointer;
+}
+.footer .menus .menus-p p:hover{
+  color: #0D0A19;
+
+}
+/* footer section end  */
+
+/* copy right section start  */
+.copy-right{
+  padding: 18px 0;
+}
+
+.copy-right .main{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.copy-right .main .ancor{
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+.copy-right .main .ancor a{
+  font-size: 14px;
+  font-weight: 700;
+  color: #0D0A19;
+  letter-spacing: -0.1px;
+}
+.copy-right .main .united{
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+.copy-right .main .language{
+  display: flex;
+
+  gap: 10px;
+}
+.copy-right .main .united h6{
+  font-size: 14px;
+  font-weight: 700;
+  color: #9A9EA7;
+  letter-spacing: -0.1px;
+}
+.copy-right .main .united i{
+  color: #9A9EA7;
+}
+/* copy right section end  */
+
+
+/* responsive  */
+
+
+@media (min-width:320px) and (max-width:575.99px){
+  h2{
+  font-size: 22px;
+}
+h3{
+   font-size: 14px;
+}
+p{
+  font-size: 12px; 
+}
+nav ul{
+  gap: 15px !important;
+}
+nav .user{
+  margin-left: 0;
+  gap: 9px;
+}
+.banner .contant-part{
+  padding-top:50px ;
+}
+.banner .contant-part h1{
+  font-size: 34px;
+  width: 100%;
+  line-height: 54px;
+}
+.banner .contant-part P{
+  font-size: 15px;
+  width: 100%;
+  margin-top: 15px;
+}
+.banner .main{
+  display: none;
+}
+.banner .banner-img{
+  height: 300PX;
+}
+.logo{
+  padding: 60px 0 20px 0;
+}
+.logo .logo-part{
+  flex-direction: column;
+  gap: 30px;
+}
+.card-part .carrt-part{
+  flex-direction: column;
+  gap: 20px;
+}
+.auctions{
+  padding: 44px 0px 40px 0px;
+}
+.auctions .items-part img{
+  display: none;
+}
+.auctions .first-iteM p{
+  width: 100%;
+}
+.find-section{
+  padding: 25px 0;
+}
+.find-section .menU{
+  display: none;
+}
+.find-section .row{
+  row-gap: 20px;
+}
+
+.footer .footer-menus{
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  row-gap: 20px;
+}
+.copy-right{
+  padding: 10px 0;
+}
+.copy-right .main .united{
+  display: none;
+}
+.copy-right .main .ancor a{
+  font-size: 12px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+}
